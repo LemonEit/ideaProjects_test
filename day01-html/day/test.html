@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>练习一：用户注册表</title>
+</head>
+<body>
+
+<form action="#" name="form" method="get">
+    <table align="center" border="1" width="500" cellspacing="0" cellpadding="10">
+        <h2 align="center">用户注册表</h2>
+        <tr>
+            <td width="20%" align="center" height="6">用户名</td>
+            <td>
+                <input type="text" name="username" size="20">
+            </td>
+        </tr>
+        <tr>
+            <td align="center">密码</td>
+            <td>
+                <input type="password" name="password" size="20">
+            </td>
+        </tr>
+        <tr>
+            <td align="center">确认密码</td>
+            <td>
+                <input type="password" name="repassword" size="20">
+            </td>
+        </tr>
+        <tr>
+            <td align="center">电子邮箱</td>
+            <td>
+                <input type="text" name="email" size="20">
+            </td>
+        </tr>
+        <tr>
+            <td align="center">手机号码</td>
+            <td>
+                <input type="text" name="phone" size="20">
+            </td>
+        </tr>
+        <tr>
+            <td align="center">性别</td>
+            <td>
+                <input type="radio" name="sex" value="male">男
+                <input type="radio" name="sex" value="female">女
+            </td>
+        </tr>
+        <tr>
+            <td align="center">是否有房</td>
+            <td>
+                <input type="radio" name="house" value="yes">有
+                <input type="radio" name="house" value="no">无
+            </td>
+        </tr>
+        <tr>
+            <td align="center">爱好</td>
+            <td>
+                <input type="checkbox" name="hobby" value="sports">运动
+                <input type="checkbox" name="hobby" value="music">音乐
+                <input type="checkbox" name="hobby" value="reading">阅读
+            </td>
+        </tr>
+        <tr>
+            <td align="center">户籍</td>
+            <td>
+                <select name="hometown">
+                    <option value="beijing">北京</option>
+                    <option value="shanghai">上海</option>
+                    <option value="shenzhen">深圳</option>
+                    <option value="guangzhou">广州</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td align="center">课程</td>
+            <td>
+                <input type="checkbox" name="course" value="math">数学
+                <input type="checkbox" name="course" value="english">英语
+                <input type="checkbox" name="course" value="history">历史
+            </td>
+        </tr>
+        <tr>
+            <td align="center">头像</td>
+            <td>
+                <input type="file" name="avatar">
+            </td>
+        </tr>
+        <tr>
+            <td align="center">个人介绍</td>
+            <td>
+                <textarea name="introduction" rows="10" cols="30"></textarea>
+            </td>
+        </tr>
+        <tr>
+            <td align="center">验证码</td>
+            <td>
+                <input type="text" name="captcha" size="10">8888
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" align="center">
+                <input type="checkbox" name="agreement" value="yes">是否阅读并同意协议
+            </td>
+        </tr>
+        <tr colspan="2" align="center">
+            <td colspan="2" align="center">
+                <input type="submit" value="提交">
+                <input type="reset" value="重置">
+            </td>
+        </tr>
+    </table>
+
+</form>
+
+
+</body>
+</html>

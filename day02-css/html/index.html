@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Title</title>
+    <style>
+        #myButton {
+            border-radius: 2000px;
+            background-color: #66ccff;
+        }
+
+    </style>
+    <script>
+<!--点击按钮显示隐藏div-->
+     function showDiv() {
+         const box = document.querySelector('.box');
+         if (box.style.display === 'none') {
+             box.style.display = 'block';
+         } else {
+             box.style.display = 'none';
+         }
+         // Update button text to reflect current state
+         document.getElementById('myButton').innerText = box.style.display === 'none' ? 'Show' : 'Hide';
+
+     }
+
+    </script>
+</head>
+<body>
+<button id="myButton" onclick="showDiv()">Click Me</button>
+<div  class="box" style="display: none;">
+  <p>This is a paragraph.</p>
+  <p>This is a paragraph.</p>
+  <p>This is a paragraph.</p>
+  <p>This is a paragraph.</p>
+  <p>This is a paragraph.</p>
+  <p>This is a paragraph.</p>
+  <p>This is a paragraph.</p>
+  <p>This is a paragraph.</p>
+  <p>This is a paragraph.</p>
+  <p>This is a paragraph.</p>
+  <p>This is a paragraph.</p>
+  <p>This is a paragraph.</p>
+  <p>This is a paragraph.</p>
+  <p>This is a paragraph.</p>
+</div>
+</body>
+</html>
